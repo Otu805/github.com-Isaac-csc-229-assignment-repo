@@ -1,0 +1,2 @@
+# Optional: send .php as default when directory is requested
+DirectoryIndex index.php
