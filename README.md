@@ -1,8 +1,8 @@
 # Student Registration System
 
-Name: Ekeng, Alex-Ralph Kingsley
+Name: Otu, Isaac Benjamin
 
-Matric Number: 23/CSC/087  
+Matric Number: 23/CSC/229 
 
 Course Code: CSC 282
 
